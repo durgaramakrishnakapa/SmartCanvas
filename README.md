@@ -172,46 +172,11 @@ Smart Canvas AI leverages several online services that require active internet c
 5. View the AI-generated solution with step-by-step explanations
 6. The solution will appear in the sidebar with professionally formatted HTML output
 
-## 🌐 API Endpoints
 
-- **Health Check**: `http://localhost:8000/health` - Service status monitoring
-- **Solve Problem**: `http://localhost:8000/solve-problem` (POST) - AI problem solving
-- **API Documentation**: `http://localhost:8000/docs` - Interactive API documentation
 
-## 🛡️ Security & Privacy
-
-- **API Key Security**: Never commit API keys to version control
-- **HTTPS Encryption**: Secure communication with AI services
-- **Input Validation**: Sanitized image inputs and content filtering
-- **Rate Limiting**: Protection against API abuse and quota management
-
-## 🚀 Deployment
-
-Smart Canvas AI is ready for production deployment with:
-
-- **Containerization Support**: Docker configuration available
-- **Cloud Platforms**: Optimized for Render, AWS, Azure, and Google Cloud
-- **Auto-scaling**: Designed for horizontal scaling with multiple instances
-- **Health Monitoring**: Built-in health checks and service availability
-
-## 🤝 Contributing
-
-We welcome contributions to Smart Canvas AI! Please read our contributing guidelines for details on our code of conduct and the process for submitting pull requests.
-
-## 📄 License
-
-This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
-
-## 📞 Support
-
-For support, please contact the development team or open an issue in the repository.
 
 ---
 
-<div align="center">
 
-**Made with ❤️ for the learning community**
-
-[Back to Top](#-smart-canvas-ai---intelligent-drawing--problem-solver)
 
 </div>
